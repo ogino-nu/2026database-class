@@ -5,3 +5,4 @@ postgis-osm/JPN_adm/*
 postgis-osm/osm/*
 postgis-osm/sample/*
 postgis-osm/sql/*
+.env
